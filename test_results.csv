@@ -1,0 +1,5 @@
+test,p_value,effect,verdict
+H1 inbound late vs on time (chi-square),0.0,late share 76.0% vs 9.0% (+67.0 p.p.),H0 rejected
+H2 tight (≤40) vs buffered (≥45) turn (Welch t),1.2168845547571038e-21,"11.7 vs 7.2 min, +4.5 min [95% CI 3.6…5.4], n=2904/2990, Mann–Whitney p=4.3e-49",H0 rejected
+H3 evening vs morning (Welch t),6.111055228127325e-22,"12.2 vs 5.8 min, +6.4 min [95% CI 5.1…7.6], n=1222/3530, Mann–Whitney p=1.0e-27",H0 rejected
+H4 A320ceo vs A320neo (chi-square),0.020808941463212504,late share ceo 17.8% vs neo 15.6%,H0 rejected
